@@ -1,0 +1,267 @@
+﻿/* ===== Base Styles ===== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #d8b88e; /* Softer take on burlywood */
+    color: #222222;
+    line-height: 1.6;
+}
+
+/* ===== Header ===== */
+.HeaderRow {
+    display: flex;
+    align-items: stretch;
+    background-color: #1c1c1c; /* Matches your new logo's dark background */
+    border-bottom: 3px solid #8c5a32;
+    min-height: 150px;
+}
+
+.HeaderColumnLeft {
+    width: 240px;
+    min-height: 150px;
+    background-color: #1c1c1c;
+    background-image: url('../Images/Bold.PNG');
+    background-size: contain; /* Fits 100% of the logo inside the box without cropping */
+    background-position: center; /* Centers it horizontally and vertically */
+    background-repeat: no-repeat;
+    border-right: 3px solid #8c5a32;
+    flex-shrink: 0;
+}
+
+.HeaderColumnRight {
+    flex: 1;
+    min-height: 150px;
+    background-image: url('../Images/CoffeeBanner.png');
+    background-size: cover;
+    background-position: center;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 15px;
+}
+
+    .HeaderColumnRight .HeaderTitle {
+        font-size: 2rem;
+        font-style: italic;
+        text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.8);
+    }
+
+.HeaderText {
+    font-size: 0.9rem;
+    font-style: italic;
+    margin-top: 6px;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+}
+
+/* ===== Navigation Bar ===== */
+.topnav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    background-color: #4a4a4a;
+}
+
+    .topnav a {
+        color: #f2f2f2;
+        text-align: center;
+        padding: 14px 22px;
+        text-decoration: none;
+        font-weight: bold;
+        font-size: 0.95rem;
+    }
+
+        .topnav a:hover,
+        .topnav a.active {
+            background-color: #dddddd;
+            color: #111111;
+        }
+
+/* ===== Main Page Layout ===== */
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    max-width: 1140px;
+    margin: 25px auto;
+    padding: 0 15px;
+}
+
+.columnLeft:empty {
+    display: none;
+}
+
+.columnCentre {
+    flex: 2;
+    min-width: 300px;
+    background-color: #ffffff;
+    border: 1px solid #b59b7c;
+    padding: 28px;
+}
+
+    .columnCentre h1,
+    .columnCentre .HeaderTitle {
+        font-size: 1.6rem;
+        color: #2b1d14;
+        margin-bottom: 10px;
+        padding-bottom: 8px;
+        border-bottom: 2px solid #d8b88e;
+    }
+
+    .columnCentre h2 {
+        font-size: 1.15rem;
+        color: #444444;
+        margin-bottom: 14px;
+    }
+
+    .columnCentre p {
+        margin-bottom: 14px;
+    }
+
+    .columnCentre ul {
+        margin: 10px 0 18px 24px;
+    }
+
+    .columnCentre li {
+        margin-bottom: 6px;
+    }
+
+.columnRight {
+    flex: 1;
+    min-width: 280px;
+    text-align: center;
+}
+
+    .columnRight img,
+    .columnRight video {
+        max-width: 100%;
+        height: auto;
+        border: 1px solid #b59b7c;
+        background-color: #ffffff;
+    }
+
+/* ===== Tables ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #dddddd;
+    vertical-align: middle;
+}
+
+th {
+    background-color: #4a4a4a;
+    color: #ffffff;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+td img {
+    display: block;
+    border: 1px solid #cccccc;
+}
+
+/* ===== Forms ===== */
+form p {
+    margin-bottom: 16px;
+}
+
+label {
+    font-weight: bold;
+    display: inline-block;
+    margin-bottom: 4px;
+}
+
+input[type="text"],
+input[type="tel"],
+select,
+textarea {
+    width: 100%;
+    max-width: 480px;
+    padding: 8px 10px;
+    border: 1px solid #999999;
+    font-family: inherit;
+    font-size: 0.95rem;
+}
+
+button[type="submit"],
+button[type="button"] {
+    background-color: #4a4a4a;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+    button[type="submit"]:hover,
+    button[type="button"]:hover {
+        background-color: #2b1d14;
+    }
+
+.Error {
+    color: #cc0000;
+    font-size: 0.9rem;
+    display: block;
+    margin-top: 4px;
+}
+
+/* ===== Footer ===== */
+.footerWrapper {
+    max-width: 1140px;
+    margin: 20px auto 30px auto;
+    padding: 15px;
+    background-color: #ffffff;
+    border: 1px solid #b59b7c;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.bottomLeft img {
+    width: 240px;
+    height: auto;
+    display: block;
+}
+
+.footer {
+    flex: 1;
+    min-width: 260px;
+    height: 60px;
+    background-image: url('../Images/OraclePartner.png'), url('../Images/MicrosoftPartner.png'), url('../Images/mysqlpartner.png');
+    background-position: left center, center center, right center;
+    background-size: contain, contain, contain;
+    background-repeat: no-repeat, no-repeat, no-repeat;
+}
+
+@media screen and (max-width: 650px) {
+    .HeaderRow {
+        flex-direction: column;
+    }
+
+    .HeaderColumnRight {
+        width: 100%;
+    }
+
+    .topnav a {
+        width: 50%;
+        border-bottom: 1px solid #5e5e5e;
+    }
+}

@@ -1,0 +1,91 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>Hot Beans Web - Work For Us</title>
+    <link rel="stylesheet" type="text/css" href="Styles/Unit6_Style.css" />
+    <script src="Scripts/WorkForUs.js" defer></script>
+</head>
+<body>
+    <div class="HeaderRow">
+        <div class="HeaderColumnLeft"></div>
+        <div class="HeaderColumnRight">
+            <h1 class="HeaderTitle">The Hot Beans</h1>
+            <p class="HeaderText">Hot Beans Web copyright (c) 2026</p>
+        </div>
+    </div>
+
+    <div class="topnav">
+        <a href="index.html">Home</a>
+        <a href="companyProfile.html">Company Profile</a>
+        <a href="employees.html">Employees</a>
+        <a href="CurrentVacancies.html">Current Vacancies</a>
+        <a href="WorkForUs.html" class="active">Work For Us!</a>
+        <a href="UsefulLinks.html">Useful Links</a>
+    </div>
+
+    <div class="row">
+        <div class="columnCentre">
+            <h1 class="HeaderTitle">Work For The Hot Beans Company</h1>
+            <h2>Please complete the online application form below. Fields marked with * are required.</h2>
+
+            <form name="VacancyApplicationForm" action="ThankYou.html" method="get" onsubmit="return ValidateVacancyForm()">
+                <p>
+                    <label for="fname">* First Name:</label><br>
+                    <input type="text" id="fname" name="fname">
+                    <span id="fNameError" class="Error"></span>
+                </p>
+
+                <p>
+                    <label for="sname">* Last Name:</label><br>
+                    <input type="text" id="sname" name="sname">
+                    <span id="sNameError" class="Error"></span>
+                </p>
+
+                <p>
+                    <strong>* Are you a UK resident?</strong><br>
+                    <input type="radio" id="ukResidentYes" name="ukResident" value="Yes">
+                    <label for="ukResidentYes">Yes</label>
+                    <input type="radio" id="ukResidentNo" name="ukResident" value="No">
+                    <label for="ukResidentNo">No</label>
+                    <span id="ukResidentError" class="Error"></span>
+                </p>
+
+                <p>
+                    <label for="telNo">* Telephone contact details:</label><br>
+                    <input type="tel" id="telNo" name="telNo">
+                    <span id="telNoError" class="Error"></span>
+                </p>
+
+                <p>
+                    <label for="JobType">* Select the job:</label><br>
+                    <select name="JobType" id="JobType">
+                        <option value="">-- Choose a job --</option>
+                        <option value="Junior Web Developer">Junior Web Developer</option>
+                        <option value="Senior Web Developer">Senior Web Developer</option>
+                        <option value="CyberSecurity Solutions Architect">CyberSecurity Solutions Architect</option>
+                        <option value="Business Analyst">Business Analyst</option>
+                    </select>
+                    <span id="JobTypeError" class="Error"></span>
+                </p>
+
+                <p>
+                    <label for="txtAnyOtherInfo">Other information to support your application:</label><br>
+                    <textarea id="txtAnyOtherInfo" name="txtAnyOtherInfo" rows="4" cols="50"></textarea>
+                </p>
+
+                <p>
+                    <button type="submit">Apply Now</button>
+                </p>
+            </form>
+        </div>
+    </div>
+
+    <div class="footerWrapper">
+        <div class="bottomLeft">
+            <img src="Images/SocialIcons.png" alt="Social Media Icons" />
+        </div>
+        <div class="footer"></div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,51 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>Hot Beans Web - Thank You</title>
+    <link rel="stylesheet" type="text/css" href="Styles/Unit6_Style.css" />
+</head>
+<body>
+    <div class="HeaderRow">
+        <div class="HeaderColumnLeft"></div>
+        <div class="HeaderColumnRight">
+            <h1 class="HeaderTitle">The Hot Beans</h1>
+            <p class="HeaderText">Hot Beans Web copyright (c) 2026</p>
+        </div>
+    </div>
+
+    <div class="topnav">
+        <a href="index.html">Home</a>
+        <a href="companyProfile.html">Company Profile</a>
+        <a href="employees.html">Employees</a>
+        <a href="CurrentVacancies.html">Current Vacancies</a>
+        <a href="WorkForUs.html">Work For Us!</a>
+        <a href="UsefulLinks.html">Useful Links</a>
+    </div>
+
+    <div class="row">
+        <div class="columnCentre">
+            <h1 class="HeaderTitle">Thank You for Your Enquiry</h1>
+            <h2>Someone from our recruitment team will be in touch soon.</h2>
+            <p>You can use the button below to verify your browser details.</p>
+            <button type="button" onclick="CheckBrowser()">Check Browser</button>
+        </div>
+        <div class="columnRight">
+            <img src="Images/Web-Designing-company.jpg" alt="Web design illustration" width="250" />
+        </div>
+    </div>
+
+    <div class="footerWrapper">
+        <div class="bottomLeft">
+            <img src="Images/SocialIcons.png" alt="Social Media Icons" />
+        </div>
+        <div class="footer"></div>
+    </div>
+
+    <script>
+        function CheckBrowser() {
+            alert("Your browser: " + navigator.userAgent);
+        }
+    </script>
+</body>
+</html>
